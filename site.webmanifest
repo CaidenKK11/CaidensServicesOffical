@@ -1,0 +1,17 @@
+{
+  "name": "CaidensServices",
+  "short_name": "Caiden",
+  "description": "Thoughtful websites and custom digital projects.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7fa",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
